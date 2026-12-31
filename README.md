@@ -43,8 +43,6 @@ Topics I'm planning to document include:
 5. **Azure infrastructure and Azure DevOps** — practical labs and platform engineering patterns.
 6. **Linux administration and troubleshooting** — repeatable notes and automation exercises.
 
-The write-ups will distinguish completed professional work from personal lab implementations. Client details and internal configurations will not be published.
-
 ## Connect
 
 - [GitHub](https://github.com/mathavi-natarajan)
