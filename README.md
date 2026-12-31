@@ -40,8 +40,9 @@ Topics I'm planning to document include:
 2. **Jenkins/Groovy website deployment pipeline** — a recreated example based on professional experience.
 3. **Amazon RDS Blue/Green upgrade** — a sanitized technical walkthrough.
 4. **Terraform version upgrades** — compatibility, planning, and validation notes.
-5. **Azure infrastructure and Azure DevOps** — practical labs and platform engineering patterns.
-6. **Linux administration and troubleshooting** — repeatable notes and automation exercises.
+5. **Azure infrastructure, Azure DevOps and Terraform** — recreated the deployment using platform engineering patterns based on my experience.
+6. **Azure infrastructure and Bicep module** - recreated an example based on professional experience.
+7. **Linux administration and troubleshooting** — repeatable notes and automation exercises.
 
 ## Connect
 
